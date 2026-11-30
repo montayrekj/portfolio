@@ -115,7 +115,7 @@ const APPS: App[] = [
   {
     id: 'cebu-timepieces',
     title: 'Cebu Timepieces',
-    url: 'https://cebu-timepieces.vercel.app/',
+    url: 'https://www.cebutimepieces.com/',
     async run(base) {
       const [[home, homeHtml], [catalog, catalogHtml]] = await Promise.all([
         page('Home page', base, 'Cebu Timepieces'),
@@ -164,7 +164,7 @@ const APPS: App[] = [
   {
     id: 'trim-station',
     title: 'Trim Station',
-    url: 'https://trim-station.vercel.app/',
+    url: 'https://www.trimstation-cebu.com/',
     async run(base) {
       const [[home, html], sitemap] = await Promise.all([
         page('Home page', base, 'Trim Station'),

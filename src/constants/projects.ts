@@ -83,7 +83,7 @@ export const PROJECTS: Project[] = [
     imageSm: CebuTimepiecesSm,
     ratio: 3380 / 1742,
     tags: ['Next.js', 'TailwindCSS', 'Google Sheets', 'Sharp'],
-    projectLink: 'https://cebu-timepieces.vercel.app/',
+    projectLink: 'https://cebutimepieces.com/',
   },
   {
     title: 'ShineOn Car Solutions',
@@ -103,7 +103,7 @@ export const PROJECTS: Project[] = [
     imageSm: TrimStationSm,
     ratio: 2880 / 1472,
     tags: ['Next.js', 'Setmore booking', 'Google Maps'],
-    projectLink: 'https://trim-station.vercel.app/',
+    projectLink: 'https://trimstation-cebu.com/',
   },
   {
     title: 'Dink Up',
