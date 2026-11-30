@@ -143,25 +143,6 @@ const APPS: App[] = [
     },
   },
   {
-    id: 'shineon',
-    title: 'ShineOn Car Solutions',
-    url: 'https://shineon-web.vercel.app/',
-    async run(base) {
-      const [home, html] = await page('Home page', base, 'ShineOn');
-      const estimator = !html
-        ? skipped('Estimator')
-        : html.includes('Start your estimate')
-          ? check('Estimator', 'ok', 'Rendered on the home page')
-          : check('Estimator', 'fail', 'The estimate form is missing from the page');
-      const photo = html && imageSrc(html, base, (src) => src.startsWith('/_next/image'));
-      const [gallery, preview] = await Promise.all([
-        photo ? file('Gallery photo', photo, /^image\//, 'Optimized studio photo') : skipped('Gallery photo'),
-        linkPreview(html, base),
-      ]);
-      return [home, estimator, gallery, preview];
-    },
-  },
-  {
     id: 'trim-station',
     title: 'Trim Station',
     url: 'https://www.trimstation-cebu.com/',
@@ -181,6 +162,25 @@ const APPS: App[] = [
         })(),
       ]);
       return [home, sitemap, await linkPreview(html, base)];
+    },
+  },
+  {
+    id: 'shineon',
+    title: 'ShineOn Car Solutions',
+    url: 'https://shineon-web.vercel.app/',
+    async run(base) {
+      const [home, html] = await page('Home page', base, 'ShineOn');
+      const estimator = !html
+        ? skipped('Estimator')
+        : html.includes('Start your estimate')
+          ? check('Estimator', 'ok', 'Rendered on the home page')
+          : check('Estimator', 'fail', 'The estimate form is missing from the page');
+      const photo = html && imageSrc(html, base, (src) => src.startsWith('/_next/image'));
+      const [gallery, preview] = await Promise.all([
+        photo ? file('Gallery photo', photo, /^image\//, 'Optimized studio photo') : skipped('Gallery photo'),
+        linkPreview(html, base),
+      ]);
+      return [home, estimator, gallery, preview];
     },
   },
   {

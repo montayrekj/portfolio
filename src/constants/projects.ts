@@ -86,16 +86,6 @@ export const PROJECTS: Project[] = [
     projectLink: 'https://cebutimepieces.com/',
   },
   {
-    title: 'ShineOn Car Solutions',
-    description:
-      'A site for ShineOn, a car detailing studio in Cebu City. Pick a vehicle size and services like tint, PPF, coatings or paint correction, and it gives a price range and shop time in about 30 seconds, then opens Messenger with the quote filled in.',
-    image: ShineOn,
-    imageSm: ShineOnSm,
-    ratio: 3382 / 1728,
-    tags: ['Next.js', 'TypeScript', 'Messenger handoff'],
-    projectLink: 'https://shineon-web.vercel.app/',
-  },
-  {
     title: 'Trim Station',
     description:
       'The website for Trim Station, a two-chair barbershop in Cebu City: a price board, barber profiles, a style chart to point at, live open-or-closed hours, a map, and online booking through Setmore.',
@@ -104,6 +94,16 @@ export const PROJECTS: Project[] = [
     ratio: 2880 / 1472,
     tags: ['Next.js', 'Setmore booking', 'Google Maps'],
     projectLink: 'https://trimstation-cebu.com/',
+  },
+  {
+    title: 'ShineOn Car Solutions',
+    description:
+      'A site for ShineOn, a car detailing studio in Cebu City. Pick a vehicle size and services like tint, PPF, coatings or paint correction, and it gives a price range and shop time in about 30 seconds, then opens Messenger with the quote filled in.',
+    image: ShineOn,
+    imageSm: ShineOnSm,
+    ratio: 3382 / 1728,
+    tags: ['Next.js', 'TypeScript', 'Messenger handoff'],
+    projectLink: 'https://shineon-web.vercel.app/',
   },
   {
     title: 'Dink Up',
