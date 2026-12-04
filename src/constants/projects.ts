@@ -6,6 +6,8 @@ import CebuTimepieces from '../assets/builds/cebu-timepieces-1600.webp';
 import CebuTimepiecesSm from '../assets/builds/cebu-timepieces-800.webp';
 import ShineOn from '../assets/builds/shineon-1600.webp';
 import ShineOnSm from '../assets/builds/shineon-800.webp';
+import CarRental from '../assets/builds/car-rental-1600.webp';
+import CarRentalSm from '../assets/builds/car-rental-800.webp';
 import TrimStation from '../assets/builds/trim-station-1600.webp';
 import TrimStationSm from '../assets/builds/trim-station-800.webp';
 import TopFrame from '../assets/builds/top-frame-1600.webp';
@@ -104,6 +106,16 @@ export const PROJECTS: Project[] = [
     ratio: 3382 / 1728,
     tags: ['Next.js', 'TypeScript', 'Messenger handoff'],
     projectLink: 'https://shineon-web.vercel.app/',
+  },
+  {
+    title: 'Car Rental App',
+    description:
+      'A booking site for a car rental in Cebu. Renters filter the fleet, see which days and hours a car is free and the full price up front, then send a request in three steps with no account, confirmed by an emailed code and an ID photo. The owner reviews and approves each request from an admin dashboard.',
+    image: CarRental,
+    imageSm: CarRentalSm,
+    ratio: 2880 / 1472,
+    tags: ['Next.js', 'Prisma', 'PostgreSQL', 'Better Auth'],
+    projectLink: 'https://car-rental-app-olive-one.vercel.app/',
   },
   {
     title: 'Dink Up',

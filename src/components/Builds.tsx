@@ -22,8 +22,8 @@ function Links({ project }: { project: Project }) {
 }
 
 export default function Builds() {
-  const featured = PROJECTS.slice(0, 7);
-  const gang = PROJECTS.slice(7);
+  const featured = PROJECTS.slice(0, 8);
+  const gang = PROJECTS.slice(8);
 
   return (
     <section className="section builds" id="builds" aria-labelledby="builds-title">

@@ -184,6 +184,24 @@ const APPS: App[] = [
     },
   },
   {
+    id: 'car-rental',
+    title: 'Car Rental App',
+    url: 'https://car-rental-app-olive-one.vercel.app/',
+    async run(base) {
+      const [home, html] = await page('Home page', base, 'Car Rental Cebu');
+      const slugs = [...new Set([...html.matchAll(/href="\/cars\/([^"?#]+)"/g)].map((m) => m[1]))];
+      const fleet = !html
+        ? skipped('Fleet')
+        : slugs.length
+          ? check('Fleet', 'ok', `${count(slugs.length, 'car', 'cars')} listed`)
+          : check('Fleet', 'fail', 'No cars on the home page');
+      const car = slugs[0]
+        ? (await page('Car page', new URL(`/cars/${slugs[0]}`, base).toString(), 'Car Rental Cebu'))[0]
+        : skipped('Car page');
+      return [home, fleet, car];
+    },
+  },
+  {
     id: 'dink-up',
     title: 'Dink Up',
     url: 'https://dink-up.vercel.app/',
