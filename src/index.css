@@ -1441,6 +1441,18 @@ html.dark .link:hover {
   overflow-wrap: anywhere;
   text-decoration: none;
 }
+.way__alt {
+  font-size: 15px;
+  font-weight: 560;
+  overflow-wrap: anywhere;
+}
+.way__alt a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+.way__alt a:hover {
+  text-decoration-thickness: 2px;
+}
 a.way__main:hover {
   text-decoration: underline;
   text-decoration-thickness: 3px;

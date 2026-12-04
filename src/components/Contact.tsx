@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import resume from '../../public/resume.pdf';
 import { ArrowDown, ArrowRight, ArrowUpRight, GitHubMark, HalftoneRamp, LinkedInMark } from './Marks';
 
-const EMAIL = 'kmontayre07@gmail.com';
+const EMAIL = 'king@montayrekj.dev';
+const GMAIL = 'kmontayre07@gmail.com';
 const LINKEDIN = 'https://www.linkedin.com/in/king-joshua-montayre/';
 
 type CopyState = 'idle' | 'copied' | 'failed';
@@ -49,10 +50,13 @@ export default function Contact() {
         <div className="way way--mail">
           <p className="way__label">Email</p>
           <a className="way__main" href={`mailto:${EMAIL}`}>
-            kmontayre07
+            king
             <wbr />
-            @gmail.com
+            @montayrekj.dev
           </a>
+          <p className="way__alt">
+            or <a href={`mailto:${GMAIL}`}>{GMAIL}</a>
+          </p>
           <div className="way__actions">
             <a className="way__btn way__btn--solid" href={`mailto:${EMAIL}`}>
               Write an email <ArrowRight />
