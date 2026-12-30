@@ -152,12 +152,11 @@ export const PROJECTS: Project[] = [
   {
     title: 'TopFrame',
     description:
-      'An AI-powered Instagram post curator. Upload 20+ photos, describe your vibe, and let AI pick the best shots and generate caption and song suggestions — powered by Claude and Ollama.',
+      'An AI Instagram post curator, installable as a PWA. Add photos from your camera roll and name a vibe: Gemini scores every shot, cuts near-duplicates, and picks a carousel in posting order, then writes three captions and five song picks.',
     image: TopFrame,
     imageSm: TopFrameSm,
-    ratio: 3410 / 1742,
-    tags: ['Next.js', 'TailwindCSS', 'Claude AI', 'Ollama'],
-    typeCover: true,
+    ratio: 2880 / 1472,
+    tags: ['React', 'Vite', 'PWA', 'Gemini AI'],
     projectLink: 'https://top-frame.vercel.app/',
     githubLink: 'https://github.com/montayrekj/top-frame',
   },
