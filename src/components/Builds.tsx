@@ -102,7 +102,7 @@ export default function Builds() {
                   <span>{p.title}</span>
                 </div>
               ) : (
-                <div className="gang__img">
+                <div className={p.ratio < 1.8 ? 'gang__img gang__img--art' : 'gang__img'}>
                   <img src={p.imageSm} alt="" loading="lazy" decoding="async" />
                 </div>
               )}

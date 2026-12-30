@@ -1139,7 +1139,8 @@ html.dark .link:hover {
   border-bottom: 1.5px dashed var(--ink);
 }
 .gang__img {
-  aspect-ratio: 16 / 10;
+  /* the page screenshots are ~1.96:1; a taller frame crops their sides */
+  aspect-ratio: 1.96 / 1;
   overflow: hidden;
   background: var(--k-10);
   outline: 1px solid var(--hair);
@@ -1149,6 +1150,10 @@ html.dark .link:hover {
   height: 100%;
   object-fit: cover;
   object-position: top center;
+}
+/* CodePen demos are centered art, not pages: crop evenly */
+.gang__img--art img {
+  object-position: center;
 }
 .gang__img--type {
   display: grid;
